@@ -1,6 +1,6 @@
 # Welcome Everyone!
 
-Today, the Monteverde machine (medium-rated) from HackTheBox was completed and documented. This box focuses on exploiting an Active Directory environment.
+Today, the Monteverde machine (medium-rated) from HackTheBox was completed and documented. This box focuses on exploiting an Active Directory environment that also covered leveraging Azure AD Connect replications permissions's features.
 Without further ado, let’s get started!
 
 ![image](/HTB/Monteverde/Monteverde_images/1.png)
